@@ -1,0 +1,14 @@
+
+Remarques sur scraper.py :
+
+Les sélecteurs HTML sur X changent fréquemment. J'utilise des heuristiques robustes : article tags, lang pour texte, recherche d'/status/ dans les liens, parsing des aria-label et spans numériques. Si tu constates que certains champs sont None, il faudra adapter les heuristiques (voir README).
+
+Le scraping fonctionne généralement sans login pour des recherches publiques. Si X exigerait une connexion, il faudra implémenter la simulation de login (attention légal/conditions d'utilisation).
+
+Remarques sur app.py
+
+Remarques :
+
+L'endpoint est asynchrone mais exécute le scraper dans un thread via run_in_executor (Selenium est bloquant).
+
+Limite limit à 50 pour éviter surcharge. Ajustable.

@@ -1,0 +1,37 @@
+# Licence
+Ce projet est sous licence MIT. Voir le fichier `licence.yaml` pour plus de détails.
+MIT License
+Copyright (c) 11 dec 2025 NOUMBISSI Ange Landry
+La permission est accordée, à titre gratuit, à toute personne obtenant une copie
+de ce logiciel et de sa documentation associée , de traiter
+le Logiciel sans restriction, y compris, sans limitation, les droits
+d'utiliser, de copier, de modifier, de fusionner, de publier, de distribuer, de concéder en sous-licence et/ou de vendre
+des copies du Logiciel, et d'autoriser les personnes auxquelles le Logiciel est
+fourni à faire de même, sous réserve des conditions suivantes :
+
+La présente mention de droit d'auteur et la présente mention d'autorisation doivent être incluses dans toutes
+copies ou parties substantielles du Logiciel.
+
+LE LOGICIEL EST FOURNI « TEL QUEL », SANS GARANTIE D'AUCUNE SORTE, EXPRESSE OU
+IMPLICITE, Y COMPRIS, MAIS SANS S'Y LIMITER, LES GARANTIES DE QUALITÉ MARCHANDE,
+
+D'ADÉQUATION À UN USAGE PARTICULIER ET D'ABSENCE DE CONTREFAÇON.  EN AUCUN CAS, LES
+AUTEURS OU LES DÉTENTEURS DE DROITS D'AUTEUR NE SERONT RESPONSABLES DE TOUTE RÉCLAMATION, DE TOUT DOMMAGE OU DE TOUTE AUTRE
+RESPONSABILITÉ, QUE CE SOIT DANS LE CADRE D'UNE ACTION CONTRACTUELLE, DÉLICTUELLE OU AUTRE, DÉCOULANT DE,
+
+L'UTILISATION OU TOUTE AUTRE TRANSACTION LIÉE AU LOGICIEL.
+---
+
+
+⚠️ A lire avant utilisation : le scraping de sites publics peut être soumis aux conditions d'utilisation du site (et à des restrictions légales). Ce projet montre une implémentation technique à titre pédagogique. Avant de l'utiliser en production, vérifie la conformité légale et les conditions d'utilisation de X. Le sélecteur HTML peut évoluer — voir commentaires dans le README pour adapter les sélecteurs si nécessaire.
+Projet fourni à titre pédagogique.
+
+---
+
+# Conseils d'adaptation (rapide)
+- Si certains champs retournent `None`, ouvre la page X dans un navigateur, fais `Inspect` et cherche où sont les textes/compteurs. Adapte les heuristiques dans `_extract_counts_from_article`, `_extract_username_handle`, `_extract_post_url`.
+- Pour une utilisation répétée/prod, ne lancer **pas** un nouveau WebDriver par requête ; crée un pool ou un service worker qui scrape périodiquement et stocke en base.
+
+---
+
+L'auteur décline toute responsabilité quant à l'utilisation illégale ou contraire aux conditions d'utilisation de X.
